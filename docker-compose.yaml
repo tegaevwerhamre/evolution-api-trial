@@ -12,12 +12,6 @@ services:
     ports:
       - "8080"
 
-  frontend:
-    image: evoapicloud/evolution-manager:latest
-    restart: always
-    ports:
-      - "80"
-
   redis:
     image: redis:latest
     restart: always
